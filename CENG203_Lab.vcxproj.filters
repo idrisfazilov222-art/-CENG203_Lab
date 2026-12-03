@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Hash">
+      <UniqueIdentifier>{1D874D34-7817-5FB5-9177-5592B700872A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Heap">
+      <UniqueIdentifier>{4CFD5ADA-3E4B-5DAA-BE88-2B8B940D8E23}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Labs">
+      <UniqueIdentifier>{A2115DF8-BDE4-52AB-9FB6-81093B4364CA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="LinkedList">
+      <UniqueIdentifier>{86CB8141-2B50-57F8-80E4-8B677F920CCF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Queue">
+      <UniqueIdentifier>{A120F485-5FED-5487-ADCB-F29CCC9FF3F5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Recursion">
+      <UniqueIdentifier>{0B9B30FA-FDBB-5494-85B8-A14B712804DD}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Stack">
+      <UniqueIdentifier>{F26F62B6-11FD-5F4C-BDFF-BCDE9D80451C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Tree">
+      <UniqueIdentifier>{ADD32663-83AE-5B97-8AB8-5292C6390F57}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="Hash\HashFunctions.cpp">
+      <Filter>Hash</Filter>
+    </ClCompile>
+    <ClCompile Include="Hash\HashTableChaining.cpp">
+      <Filter>Hash</Filter>
+    </ClCompile>
+    <ClCompile Include="Hash\HashTableOpen.cpp">
+      <Filter>Hash</Filter>
+    </ClCompile>
+    <ClCompile Include="Heap\MaxHeap.cpp">
+      <Filter>Heap</Filter>
+    </ClCompile>
+    <ClCompile Include="Heap\PriorityQueue.cpp">
+      <Filter>Heap</Filter>
+    </ClCompile>
+    <ClCompile Include="Labs\Week02.cpp">
+      <Filter>Labs</Filter>
+    </ClCompile>
+    <ClCompile Include="Labs\Week03.cpp">
+      <Filter>Labs</Filter>
+    </ClCompile>
+    <ClCompile Include="Labs\Week04.cpp">
+      <Filter>Labs</Filter>
+    </ClCompile>
+    <ClCompile Include="Labs\Week05.cpp">
+      <Filter>Labs</Filter>
+    </ClCompile>
+    <ClCompile Include="Labs\Week06.cpp">
+      <Filter>Labs</Filter>
+    </ClCompile>
+    <ClCompile Include="Labs\Week07.cpp">
+      <Filter>Labs</Filter>
+    </ClCompile>
+    <ClCompile Include="Labs\Week08.cpp">
+      <Filter>Labs</Filter>
+    </ClCompile>
+    <ClCompile Include="LinkedList\CircularList.cpp">
+      <Filter>LinkedList</Filter>
+    </ClCompile>
+    <ClCompile Include="LinkedList\DoublyLinkedList.cpp">
+      <Filter>LinkedList</Filter>
+    </ClCompile>
+    <ClCompile Include="LinkedList\LinkedList.cpp">
+      <Filter>LinkedList</Filter>
+    </ClCompile>
+    <ClCompile Include="Queue\CircularQueue.cpp">
+      <Filter>Queue</Filter>
+    </ClCompile>
+    <ClCompile Include="Queue\Queue.cpp">
+      <Filter>Queue</Filter>
+    </ClCompile>
+    <ClCompile Include="Recursion\Recursion.cpp">
+      <Filter>Recursion</Filter>
+    </ClCompile>
+    <ClCompile Include="Stack\ArrayStack.cpp">
+      <Filter>Stack</Filter>
+    </ClCompile>
+    <ClCompile Include="Stack\Stack.cpp">
+      <Filter>Stack</Filter>
+    </ClCompile>
+    <ClCompile Include="Tree\BST.cpp">
+      <Filter>Tree</Filter>
+    </ClCompile>
+    <ClCompile Include="Tree\ExpressionTree.cpp">
+      <Filter>Tree</Filter>
+    </ClCompile>
+    <ClCompile Include="Tree\TreeUtils.cpp">
+      <Filter>Tree</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Hash\HashFunctions.h">
+      <Filter>Hash</Filter>
+    </ClInclude>
+    <ClInclude Include="Hash\HashTableChaining.h">
+      <Filter>Hash</Filter>
+    </ClInclude>
+    <ClInclude Include="Hash\HashTableOpen.h">
+      <Filter>Hash</Filter>
+    </ClInclude>
+    <ClInclude Include="Heap\MaxHeap.h">
+      <Filter>Heap</Filter>
+    </ClInclude>
+    <ClInclude Include="Heap\PriorityQueue.h">
+      <Filter>Heap</Filter>
+    </ClInclude>
+    <ClInclude Include="Labs\Labs.h">
+      <Filter>Labs</Filter>
+    </ClInclude>
+    <ClInclude Include="LinkedList\CircularList.h">
+      <Filter>LinkedList</Filter>
+    </ClInclude>
+    <ClInclude Include="LinkedList\DNode.h">
+      <Filter>LinkedList</Filter>
+    </ClInclude>
+    <ClInclude Include="LinkedList\DoublyLinkedList.h">
+      <Filter>LinkedList</Filter>
+    </ClInclude>
+    <ClInclude Include="LinkedList\LinkedList.h">
+      <Filter>LinkedList</Filter>
+    </ClInclude>
+    <ClInclude Include="LinkedList\Node.h">
+      <Filter>LinkedList</Filter>
+    </ClInclude>
+    <ClInclude Include="Queue\CircularQueue.h">
+      <Filter>Queue</Filter>
+    </ClInclude>
+    <ClInclude Include="Queue\Queue.h">
+      <Filter>Queue</Filter>
+    </ClInclude>
+    <ClInclude Include="Recursion\Recursion.h">
+      <Filter>Recursion</Filter>
+    </ClInclude>
+    <ClInclude Include="Stack\ArrayStack.h">
+      <Filter>Stack</Filter>
+    </ClInclude>
+    <ClInclude Include="Stack\Stack.h">
+      <Filter>Stack</Filter>
+    </ClInclude>
+    <ClInclude Include="Tree\BST.h">
+      <Filter>Tree</Filter>
+    </ClInclude>
+    <ClInclude Include="Tree\ExpressionTree.h">
+      <Filter>Tree</Filter>
+    </ClInclude>
+    <ClInclude Include="Tree\TreeNode.h">
+      <Filter>Tree</Filter>
+    </ClInclude>
+    <ClInclude Include="Tree\TreeUtils.h">
+      <Filter>Tree</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
