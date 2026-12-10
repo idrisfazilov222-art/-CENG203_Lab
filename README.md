@@ -23,14 +23,15 @@ CENG203_Lab/
 │  CENG203_Lab.vcxproj
 │  CENG203_Lab.vcxproj.filters
 │  main.cpp                 the ONLY main(): menu for all labs
-├── Labs/                   Labs.h + Week02.cpp ... Week08.cpp
+├── Labs/                   Labs.h + Week02.cpp ... Week09.cpp
 ├── LinkedList/             Node, LinkedList, CircularList, DNode, DoublyLinkedList
 ├── Stack/                  Stack (linked), ArrayStack
 ├── Queue/                  Queue (linked), CircularQueue
 ├── Recursion/              Recursion (countdown, factorial, power, fib, parser ...)
 ├── Tree/                   TreeNode, TreeUtils, BST, ExpressionTree
 ├── Heap/                   MaxHeap, PriorityQueue
-└── Hash/                   HashFunctions, HashTableChaining, HashTableOpen
+├── Hash/                   HashFunctions, HashTableChaining, HashTableOpen
+└── Graph/                  Graph (adjacency lists, matrix, DFS cycles, topological sort)
 ```
 
 ## Weeks
@@ -44,3 +45,4 @@ CENG203_Lab/
 | 6 | Trees, traversals, BST, expression trees | `Tree/*` |
 | 7 | Max-heap and priority queue (+ interactive heap menu) | `Heap/*` |
 | 8 | Hashing: chaining, linear / quadratic probing, double hashing, tombstones | `Hash/*` |
+| 9 | Graphs: adjacency lists and matrix, degrees, cycle detection (directed / undirected), topological sort (Kahn) | `Graph/*` |
